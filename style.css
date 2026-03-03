@@ -1,3 +1,10 @@
+body{
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
 #calculator{
   font-family: Arial, Helvetica, sans-serif;
   background-color: black;
@@ -17,6 +24,7 @@
   font-size: 3rem;
   text-align: left;
   margin: 15px 25px 15px 25px;
+  color: black
 }
 #keys{
   display: grid;
@@ -34,4 +42,34 @@ button{
   font-weight: bold;
   font-size: 1.5rem;
   color: white;
+}
+.calculate_btn{
+  background-color: hsl(240, 100%, 35%);
+}
+.operator_btn{
+  background-color: hsl(39, 100%, 40%);
+}
+.erase {
+  background-color: hsl(0, 100%, 25%);
+}
+.erase:hover {
+  background-color: hsl(0, 100%, 35%);
+}
+.erase:active{
+  background-color: hsl(0, 100%, 55%);
+}
+button:hover{
+  background-color: hsl(0, 0%, 55%);
+}
+button:active{
+  background-color: hsl(0, 0%, 60%);
+}
+.operator_btn:hover{
+  background-color: hsl(39, 100%, 50%);
+}
+.operator_btn:active{
+  background-color: hsl(39, 100%, 60%);
+}
+.calculate_btn:hover{
+  background-color: hsl(240, 100%, 45%);
 }
